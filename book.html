@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Event - Elite Event Management</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">🎉</div>
+                <a href="index.html" class="logo-text">Elite Events</a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="book.html" class="nav-link active">Book Event</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">☰</div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Book Your Event</h1>
+            <p>Let's bring your vision to life together</p>
+        </div>
+    </section>
+
+    <section class="section contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Why Book With Us?</h3>
+                    <p>Planning an event can be overwhelming, but it doesn't have to be. Our experienced team will guide
+                        you through every step of the process, ensuring your event is executed flawlessly.</p>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">✓</div>
+                        <div>
+                            <h4>Expert Planning</h4>
+                            <p>Over 13 years of experience in event management</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✓</div>
+                        <div>
+                            <h4>Full Service</h4>
+                            <p>We handle everything from planning to execution</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✓</div>
+                        <div>
+                            <h4>Customized Solutions</h4>
+                            <p>Every event is tailored to your unique needs</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✓</div>
+                        <div>
+                            <h4>Stress-Free Experience</h4>
+                            <p>Relax and enjoy while we handle the details</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 40px;">
+                        <h3>What Happens Next?</h3>
+                        <p style="margin-top: 15px;">After you submit this form, our team will:</p>
+                        <ul style="margin-top: 15px; padding-left: 20px; color: var(--gray);">
+                            <li style="margin-bottom: 10px;">Review your event details</li>
+                            <li style="margin-bottom: 10px;">Contact you within 24 hours</li>
+                            <li style="margin-bottom: 10px;">Schedule a consultation call</li>
+                            <li style="margin-bottom: 10px;">Provide a customized proposal</li>
+                        </ul>
+                    </div>
+
+                    <div class="about-image" style="margin-top: 40px;">
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                            alt="Event planning consultation">
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Event Booking Form</h3>
+                    <p style="margin-bottom: 30px;">Please fill out the form below and we'll get back to you as soon as
+                        possible.</p>
+
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" class="form-control" placeholder="Your full name">
+                            <div class="error" id="nameError">Please enter your full name</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" class="form-control" placeholder="Your email address">
+                            <div class="error" id="emailError">Please enter a valid email address</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Your phone number">
+                            <div class="error" id="phoneError">Please enter a valid phone number (min 10 digits)</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="eventType">Event Type *</label>
+                            <select id="eventType" class="form-control">
+                                <option value="">Select Event Type</option>
+                                <option value="wedding">Wedding</option>
+                                <option value="corporate">Corporate Event</option>
+                                <option value="concert">Concert</option>
+                                <option value="cultural">Cultural Program</option>
+                                <option value="birthday">Birthday Party</option>
+                                <option value="anniversary">Anniversary</option>
+                                <option value="graduation">Graduation</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="error" id="eventTypeError">Please select an event type</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="eventDate">Event Date *</label>
+                            <input type="date" id="eventDate" class="form-control">
+                            <div class="error" id="dateError">Please select a future date</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guestCount">Expected Guest Count</label>
+                            <input type="number" id="guestCount" class="form-control" placeholder="Number of guests"
+                                min="1">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">Estimated Budget</label>
+                            <select id="budget" class="form-control">
+                                <option value="">Select Budget Range</option>
+                                <option value="under-5k">Under $5,000</option>
+                                <option value="5k-10k">$5,000 - $10,000</option>
+                                <option value="10k-25k">$10,000 - $25,000</option>
+                                <option value="25k-50k">$25,000 - $50,000</option>
+                                <option value="over-50k">Over $50,000</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Event Details & Requirements</label>
+                            <textarea id="message" class="form-control" rows="5"
+                                placeholder="Tell us about your event, theme, special requirements, or any questions you have..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">Submit Booking Request</button>
+
+                        <div class="form-message success-message" id="successMessage">
+                            Thank you! Your booking request has been submitted successfully. Our team will contact you
+                            within 24 hours to discuss your event in detail.
+                        </div>
+
+                        <div class="form-message error-message" id="formErrorMessage">
+                            There was an error submitting your form. Please try again or contact us directly.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--light-gray);">
+        <div class="container">
+            <h2 class="text-center">Frequently Asked Questions</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>How far in advance should I book?</h3>
+                    <p>We recommend booking at least 3-6 months in advance for weddings and large events. However, we
+                        can accommodate shorter timelines depending on availability.</p>
+                </div>
+                <div class="service-card">
+                    <h3>What's included in your services?</h3>
+                    <p>Our full-service packages include event planning, vendor coordination, day-of management, and
+                        ongoing support. Custom packages are also available.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Do you work with specific venues?</h3>
+                    <p>We work with a wide network of venues and can help you find the perfect location, or work with a
+                        venue you've already chosen.</p>
+                </div>
+                <div class="service-card">
+                    <h3>What is your cancellation policy?</h3>
+                    <p>Cancellation policies vary by package and timeline. We'll discuss all terms and conditions during
+                        your consultation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Elite Events</div>
+                    <p>Creating exceptional events that leave lasting impressions. Our team of professionals is
+                        dedicated to making your vision a reality.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="book.html">Book Event</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p>📍 123 Event Street, Jalandhar, Punjab 144001</p>
+                    <p>📞 +1 (91) 8795672165</p>
+                    <p>✉️ info@eliteevents.com</p>
+                    <p>🕒 Mon-Fri: 9am-6pm | Sat: 10am-4pm</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Elite Event Management. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
